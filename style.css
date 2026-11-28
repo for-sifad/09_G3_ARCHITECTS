@@ -254,6 +254,28 @@ nav li a {
     font-weight: bold;
 }
 
+.sponspors {
+    text-align: center;
+}
+
+.sponspors h2 {
+    font-size: 2.4rem;
+    font-size: bold;
+    color: #131313;
+    margin-bottom: 18px;
+}
+
+.sponspors p {
+    width: 50%;
+    color: #727272;
+    margin: 0 auto 36px;
+}
+
+.sponspors div img {
+    margin: 0 30px;
+    filter: grayscale(100%);
+}
+
 @media screen and (max-width: 576px) {
     nav {
         flex-direction: column;
@@ -315,5 +337,40 @@ nav li a {
         width: 96%;
         height: 96%;
         margin: 0 auto;
+    }
+
+    .enjoy {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .enjoy>div,
+    .enjoy .img-div,
+    .sponspors p {
+        width: 100%;
+    }
+
+    .img-div button {
+        font-size: 1.2rem;
+        background-color: #FF900E;
+        color: #ffffff;
+        font-weight: bold;
+        padding: 45px 42px;
+        border: none;
+        border-radius: 5px;
+        margin: 20px 0px 0px 20px;
+    }
+
+    .sponspors h2 {
+        margin-bottom: 18px;
+    }
+
+    .sponspors p {
+        margin: 0 auto 20px;
+    }
+
+    .sponspors div img {
+        margin: 6px 30px;
+        filter: grayscale(100%);
     }
 }
