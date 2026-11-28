@@ -145,6 +145,53 @@ nav li a {
     margin-bottom: 20px;
 }
 
+.cards h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #131313;
+    margin-bottom: 12px;
+}
+
+.cards p {
+    max-width: 540px;
+    color: #727272;
+    margin-bottom: 50px;
+}
+
+.cards .cards-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.cards-container .card {
+    width: 240px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 1px solid #FF900E;
+    border-radius: 8px;
+}
+
+.card div img {
+    margin-top: 50px;
+}
+
+.card div h3 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #424242;
+}
+
+.card div p {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #727272;
+}
+
+
 @media screen and (max-width: 576px) {
     nav {
         flex-direction: column;
@@ -187,8 +234,8 @@ nav li a {
     }
 
     .teams-content {
-    width: 100%;
-    padding: 10px;
-    min-width: 0%;
-}
+        width: 100%;
+        padding: 10px;
+        min-width: 0%;
+    }
 }
