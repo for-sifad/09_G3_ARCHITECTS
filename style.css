@@ -168,4 +168,27 @@ nav li a {
         margin-bottom: 16px;
     }
 
+    .teams {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .teams .teams-images {
+        width: 100%;
+        min-width: 0%;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .teams-images img {
+        width: 100%;
+        padding: 10px;
+        display: block;
+    }
+
+    .teams-content {
+    width: 100%;
+    padding: 10px;
+    min-width: 0%;
+}
 }
