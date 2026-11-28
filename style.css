@@ -19,6 +19,15 @@
 }
 
 /* main style */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+main>section {
+    margin-top: 130px;
+}
+
 header {
     background-color: rgba(255, 144, 14, 0.1);
     padding: 0px 0px 30px 0px;
@@ -90,6 +99,52 @@ nav li a {
     margin: 0 auto;
 }
 
+.teams {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+.teams .teams-images {
+    width: 50%;
+    min-width: 0%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.teams-images img {
+    width: 100%;
+    display: block;
+}
+
+.teams-content {
+    width: 30%;
+    min-width: 0%;
+}
+
+.teams-content h3 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #131313;
+    margin-bottom: 20px;
+}
+
+.teams-content #quick {
+    font-weight: 500;
+    color: #727272;
+}
+
+.teams-content #features {
+    color: #FF900E;
+}
+
+.teams-content p {
+    color: #727272;
+    margin-bottom: 20px;
+}
+
 @media screen and (max-width: 576px) {
     nav {
         flex-direction: column;
@@ -101,16 +156,16 @@ nav li a {
     }
 
     .banner .banner-content h2 {
-    font-size: 2rem;
-    color: #131313;
-    font-width: bold;
-    margin: 0px 0px 15px 0px;
-}
+        font-size: 2rem;
+        color: #131313;
+        font-width: bold;
+        margin: 0px 0px 15px 0px;
+    }
 
-.banner .banner-content p {
-    font-size: 0.7rem;
-    padding: 4px;
-    margin-bottom: 16px;
-}
+    .banner .banner-content p {
+        font-size: 0.7rem;
+        padding: 4px;
+        margin-bottom: 16px;
+    }
 
 }
