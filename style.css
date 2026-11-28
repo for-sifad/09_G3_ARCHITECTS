@@ -8,7 +8,7 @@
 }
 
 /* shared style */
-.btn-primary{
+.btn-primary {
     font-size: 1.2rem;
     background-color: #FF900E;
     color: #ffffff;
@@ -21,6 +21,7 @@
 /* main style */
 header {
     background-color: rgba(255, 144, 14, 0.1);
+    padding: 0px 0px 30px 0px;
 }
 
 nav {
@@ -55,35 +56,61 @@ nav li a {
     font-weight: 500;
 }
 
-.banner{
+.banner {
     max-width: 1200px;
     margin: 0 auto;
     text-align: center;
 }
 
-.banner .banner-content{
+.banner .banner-content {
     max-width: 760px;
     margin: 0 auto;
 }
 
-.banner .banner-content h2{
+.banner .banner-content h2 {
     font-size: 3.2rem;
     color: #131313;
     font-width: bold;
     margin: 40px 0px 20px 0px;
 }
 
-.banner .banner-content p{
+.banner .banner-content p {
     font-size: 1rem;
     color: #727272;
     font-width: 500;
     margin-bottom: 24px;
 }
 
-.banner .banner-content button{
+.banner .banner-content button {
     margin-bottom: 24px;
 }
 
-.banner .image-div img{
-    width: 100%;
+.banner .image-div img {
+    width: 95%;
+    margin: 0 auto;
+}
+
+@media screen and (max-width: 576px) {
+    nav {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    .banner .banner-content h2 {
+    font-size: 2rem;
+    color: #131313;
+    font-width: bold;
+    margin: 0px 0px 15px 0px;
+}
+
+.banner .banner-content p {
+    font-size: 0.7rem;
+    padding: 4px;
+    margin-bottom: 16px;
+}
+
 }
